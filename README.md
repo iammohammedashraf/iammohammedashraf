@@ -24,3 +24,5 @@ Here are some ideas to get you started:
 [![Skills](https://gitshine.com/skills?i=ts,react,nextjs,node,postgres,docker,k8s,github)](https://gitshine.com/widgets)
 
 [![WakaTime coding time](https://gitshine.com/wakatime/your-wakatime-username)](https://gitshine.com/widgets)
+
+[![Quote of the day](https://gitshine.com/quote)](https://gitshine.com/widgets)
