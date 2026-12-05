@@ -22,3 +22,5 @@ Here are some ideas to get you started:
 [![Banner](https://gitshine.com/banner?title=Ada+Lovelace&subtitle=Compilers+%C2%B7+open+source+%C2%B7+coffee)](https://gitshine.com/widgets)
 
 [![Skills](https://gitshine.com/skills?i=ts,react,nextjs,node,postgres,docker,k8s,github)](https://gitshine.com/widgets)
+
+[![WakaTime coding time](https://gitshine.com/wakatime/your-wakatime-username)](https://gitshine.com/widgets)
