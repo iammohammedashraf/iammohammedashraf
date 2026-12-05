@@ -20,3 +20,5 @@ Here are some ideas to get you started:
 [![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Ada+%F0%9F%91%8B;I+build+compilers+and+tiny+tools;Currently%3A+a+Rust+database)](https://gitshine.com/widgets)
 
 [![Banner](https://gitshine.com/banner?title=Ada+Lovelace&subtitle=Compilers+%C2%B7+open+source+%C2%B7+coffee)](https://gitshine.com/widgets)
+
+[![Skills](https://gitshine.com/skills?i=ts,react,nextjs,node,postgres,docker,k8s,github)](https://gitshine.com/widgets)
