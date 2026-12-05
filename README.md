@@ -16,3 +16,5 @@ Here are some ideas to get you started:
 -->
 
 [![iammohammedashraf's GitHub stats](https://gitshine.com/card/iammohammedashraf)](https://gitshine.com/stats/iammohammedashraf)
+
+[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Ada+%F0%9F%91%8B;I+build+compilers+and+tiny+tools;Currently%3A+a+Rust+database)](https://gitshine.com/widgets)
